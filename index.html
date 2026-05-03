@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Modern-Day Redlining</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Modern-Day Redlining</h1>
+    <p>How Algorithms Can Reinforce Inequality</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      Many financial systems use hidden algorithms to determine creditworthiness.
+      These systems often rely on indirect data like zip codes and spending habits,
+      which can reinforce racial and economic inequality.
+    </p>
+  </section>
+
+  <section class="simulation">
+    <h2>Try the Credit Simulation</h2>
+
+    <label>Zip Code:</label>
+    <input type="text" id="zipcode" placeholder="e.g. 11354">
+
+    <label>Monthly Spending ($):</label>
+    <input type="number" id="spending">
+
+    <label>Payment History:</label>
+    <select id="payment">
+      <option value="good">On Time</option>
+      <option value="average">Sometimes Late</option>
+      <option value="poor">Often Late</option>
+    </select>
+
+    <button onclick="calculateScore()">Calculate Score</button>
+
+    <div id="result"></div>
+  </section>
+
+  <section class="explanation" id="explanation"></section>
+
+  <footer>
+    <p>Educational Project on Algorithmic Bias in NYC</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
